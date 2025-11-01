@@ -9,8 +9,6 @@ import router from './router'
 import 'nprogress/nprogress.css'
 
 const app = createApp(App)
-import { inject } from '@vercel/analytics'
-inject()
 const pinia = createPinia()
 
 app.use(pinia)
